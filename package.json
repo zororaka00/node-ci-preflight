@@ -17,6 +17,11 @@
     "test": "npm run build && node --test tests/*.test.mjs",
     "prepack": "npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zororaka00/node-ci-preflight.git"
+  },
+  "homepage": "https://github.com/zororaka00/node-ci-preflight/blob/main/README.md",
   "keywords": ["node", "ci", "preflight", "npm", "pnpm", "yarn", "bun", "workspace"],
   "license": "MIT",
   "devDependencies": {
