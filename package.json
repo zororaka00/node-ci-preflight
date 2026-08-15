@@ -1,0 +1,26 @@
+{
+  "name": "node-ci-preflight",
+  "version": "0.1.0",
+  "description": "Deterministic local diagnostics for Node.js CI and workspace metadata.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "node-ci-preflight": "./dist/cli/index.js" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": ["node", "ci", "preflight", "npm", "pnpm", "yarn", "bun", "workspace"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
